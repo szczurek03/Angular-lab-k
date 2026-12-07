@@ -1,0 +1,10 @@
+li a {
+  text-decoration: none;
+}
+
+.delete {
+  color: red;
+  border: 1px solid red;
+  margin-left: 5px;
+  cursor: pointer;
+}
